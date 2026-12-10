@@ -1,0 +1,220 @@
+.usuario-card{
+    border:none;
+    border-radius:18px;
+    background:#fff;
+    transition:all .25s ease;
+    box-shadow:0 3px 15px rgba(15,23,42,.06);
+}
+
+.usuario-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 30px rgba(15,23,42,.10);
+}
+
+.usuario-avatar{
+    width:58px;
+    height:58px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFF;
+
+    font-weight:700;
+    font-size:22px;
+
+    flex-shrink:0;
+
+    box-shadow:0 8px 18px rgba(37,99,235,.25);
+}
+
+.usuario-card h6{
+
+    font-size:1.08rem;
+
+    margin-bottom:2px;
+
+    color:#0F172A;
+
+}
+
+.usuario-card small{
+
+    color:#64748B;
+
+    font-size:.88rem;
+
+}
+
+.usuario-card .badge{
+
+    border-radius:999px;
+
+    padding:.42rem .85rem;
+
+    font-size:.72rem;
+
+    font-weight:600;
+
+    letter-spacing:.2px;
+
+}
+
+/* Perfil */
+
+.badge-soft-primary{
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+}
+
+.badge-soft-danger{
+
+    background:#FEE2E2;
+
+    color:#B91C1C;
+
+}
+
+/* Setores */
+
+.badge-soft-warning{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.badge-soft-success{
+
+    background:#DCFCE7;
+
+    color:#166534;
+
+}
+
+.badge-soft-info{
+
+    background:#E0F2FE;
+
+    color:#0369A1;
+
+}
+
+.badge-soft-secondary{
+
+    background:#F3F4F6;
+
+    color:#6B7280;
+
+}
+
+.usuario-card .btn-link{
+
+    color:#64748B;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+}
+
+.usuario-card .btn-link:hover{
+
+    color:#2563EB;
+
+}
+
+.pagination{
+
+    justify-content:center;
+
+    margin-top:1.5rem;
+
+}
+
+.page-link{
+
+    border-radius:10px;
+
+    margin:0 4px;
+
+    border:none;
+
+    color:#334155;
+
+    min-width:40px;
+
+    text-align:center;
+
+    box-shadow:0 2px 6px rgba(0,0,0,.05);
+
+}
+
+.page-item.active .page-link{
+
+    background:#2563EB;
+
+    border-color:#2563EB;
+
+}
+
+.page-link:hover{
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+}
+
+.row.g-4{
+
+    row-gap:24px;
+
+}
+
+@media (max-width:992px){
+
+    .usuario-avatar{
+
+        width:52px;
+        height:52px;
+
+        font-size:20px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .usuario-card{
+
+        border-radius:16px;
+
+    }
+
+    .usuario-avatar{
+
+        width:48px;
+        height:48px;
+
+        font-size:18px;
+
+    }
+
+    .usuario-card h6{
+
+        font-size:1rem;
+
+    }
+
+}

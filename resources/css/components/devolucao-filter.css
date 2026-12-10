@@ -1,0 +1,111 @@
+.filtro-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#fff;
+
+    box-shadow:0 6px 24px rgba(15,23,42,.05);
+
+}
+
+.filtro-card .card-body{
+
+    padding:24px;
+
+}
+
+.filtro-card .form-control,
+.filtro-card .form-select{
+
+    height:46px;
+
+    border-radius:12px;
+
+    border:1px solid #dbe4ee;
+
+    font-size:.92rem;
+
+    transition:.2s;
+
+}
+
+.filtro-card .form-control:focus,
+.filtro-card .form-select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 .18rem rgba(37,99,235,.15);
+
+}
+
+.filtro-card .form-label{
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+    color:#64748b;
+
+    margin-bottom:6px;
+
+}
+
+.filtro-acoes{
+
+    display:flex;
+
+    gap:10px;
+
+    align-items:flex-end;
+
+}
+
+.filtro-acoes .btn{
+
+    height:46px;
+
+    border-radius:12px;
+
+    padding:0 18px;
+
+    font-weight:600;
+
+}
+
+.filtro-periodo{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+@media (max-width:992px){
+
+    .filtro-acoes{
+
+        width:100%;
+
+        margin-top:10px;
+
+    }
+
+    .filtro-acoes .btn{
+
+        flex:1;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .filtro-periodo{
+
+        flex-direction:column;
+
+    }
+
+}

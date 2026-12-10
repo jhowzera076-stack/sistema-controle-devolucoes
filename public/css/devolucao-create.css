@@ -1,0 +1,58 @@
+.motivo-container {
+    margin-top: 20px;
+}
+
+.motivo-subtitulo {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.motivos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.motivo-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: white;
+}
+
+    .motivo-card:hover {
+        border-color: #2563eb;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+
+    .motivo-card.selected {
+        border: 2px solid #2563eb;
+        background: #eff6ff;
+    }
+
+.motivo-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.motivo-card strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.motivo-card span {
+    color: #64748b;
+    font-size: 14px;
+}

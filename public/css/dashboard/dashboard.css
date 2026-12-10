@@ -1,0 +1,219 @@
+.dashboard-card{
+
+    border-radius:18px;
+
+    transition:.25s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 1rem 2rem rgba(0,0,0,.08)!important;
+
+}
+
+.dashboard-card-icon{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:24px;
+
+}
+
+#graficoEvolucao{
+
+    width:100%;
+
+}
+
+#graficoComparacao{
+
+    width:100%;
+    min-height:320px;
+
+}
+
+.dashboard-marketplace-icon{
+
+    width:46px;
+    height:46px;
+
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-weight:700;
+
+}
+
+.dashboard-progress{
+
+    height:10px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.dashboard-progress .progress-bar{
+
+    border-radius:20px;
+
+}
+
+.dashboard-progress{
+
+    background:#edf2f7;
+
+}
+
+.dashboard-progress .progress-bar{
+
+    transition:width .5s ease;
+
+}
+
+.dashboard-shortcut{
+
+    display:block;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    text-decoration:none;
+
+    color:inherit;
+
+    border:1px solid #edf2f7;
+
+    transition:.25s;
+
+    height:100%;
+
+}
+
+.dashboard-shortcut:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 1rem 2rem rgba(0,0,0,.08);
+
+    color:inherit;
+
+    border-color:#0d6efd;
+
+}
+
+.dashboard-shortcut-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:30px;
+
+}
+
+.dashboard-shortcut h6{
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+.dashboard-shortcut p{
+
+    line-height:1.5;
+
+}
+
+.dashboard-timeline-item{
+
+    display:flex;
+
+    gap:18px;
+
+    position:relative;
+
+    padding-bottom:24px;
+
+    margin-bottom:24px;
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+.dashboard-timeline-item:last-child{
+
+    border-bottom:none;
+
+    margin-bottom:0;
+
+    padding-bottom:0;
+
+}
+
+.dashboard-avatar{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:50%;
+
+    background:#0d6efd;
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:700;
+
+    font-size:18px;
+
+    flex-shrink:0;
+
+}
+
+.dashboard-timeline-content{
+
+    flex:1;
+
+}
+
+.dashboard-timeline-content .badge{
+
+    margin-right:6px;
+
+}

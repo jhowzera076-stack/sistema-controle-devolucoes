@@ -1,0 +1,275 @@
+:root {
+
+    --rel-border: #e9ecef;
+    --rel-radius: 14px;
+    --rel-shadow: 0 6px 18px rgba(0, 0, 0, .05);
+
+}
+
+.page-title {
+
+    font-size: 1.9rem;
+
+    font-weight: 700;
+
+    color: #212529;
+
+}
+
+.page-subtitle {
+
+    color: #6c757d;
+
+    margin-bottom: 0;
+
+}
+
+.card {
+
+    border: 1px solid var(--rel-border);
+
+    border-radius: var(--rel-radius);
+
+    box-shadow: var(--rel-shadow);
+
+    transition: .25s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 28px rgba(0,0,0,.08);
+
+}
+
+.card-header {
+
+    background: #fff;
+
+    border-bottom: 1px solid var(--rel-border);
+
+    font-weight: 600;
+
+}
+
+.card-body h2 {
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+}
+
+.indicador-card {
+
+    border-left: 5px solid transparent;
+
+}
+
+.indicador-total {
+
+    border-left-color: #0d6efd;
+
+}
+
+.indicador-pendente {
+
+    border-left-color: #ffc107;
+
+}
+
+.indicador-recebido {
+
+    border-left-color: #0dcaf0;
+
+}
+
+.indicador-concluido {
+
+    border-left-color: #198754;
+
+}
+
+form .form-label {
+
+    font-size: .86rem;
+
+    font-weight: 600;
+
+    color: #495057;
+
+}
+
+.form-control,
+
+.form-select {
+
+    border-radius: 10px;
+
+    min-height: 42px;
+
+}
+
+.form-control:focus,
+
+.form-select:focus {
+
+    border-color: #0d6efd;
+
+    box-shadow: 0 0 0 .15rem rgba(13,110,253,.15);
+
+}
+
+.btn {
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+}
+
+.btn-success {
+
+    background: #198754;
+
+}
+
+.btn-danger {
+
+    background: #dc3545;
+
+}
+
+.btn-secondary {
+
+    background: #6c757d;
+
+}
+
+.table {
+
+    margin-bottom: 0;
+
+}
+
+.table thead {
+
+    background: #f8f9fa;
+
+}
+
+.table thead th {
+
+    border-bottom: 2px solid #dee2e6;
+
+    font-size: .9rem;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+.table tbody td {
+
+    vertical-align: middle;
+
+}
+
+.table tbody tr {
+
+    transition: .2s;
+
+}
+
+.table tbody tr:hover {
+
+    background: #f8fbff;
+
+}
+
+.badge {
+
+    font-size: .75rem;
+
+    padding: .45rem .7rem;
+
+    border-radius: 50rem;
+
+}
+
+#graficoEvolucao,
+
+#graficoStatus {
+
+    width: 100%;
+
+    min-height: 350px;
+
+}
+
+.pagination {
+
+    justify-content: center;
+
+    margin-top: 1rem;
+
+}
+
+.page-link {
+
+    border-radius: 8px !important;
+
+    margin: 0 .15rem;
+
+}
+
+@media (max-width: 992px) {
+
+    .card-body h2 {
+
+        font-size: 1.7rem;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .page-title {
+
+        font-size: 1.5rem;
+
+    }
+
+    .card {
+
+        margin-bottom: 1rem;
+
+    }
+
+    .table {
+
+        font-size: .88rem;
+
+    }
+
+    .btn {
+
+        width: 100%;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .card-body h2 {
+
+        font-size: 1.5rem;
+
+    }
+
+}

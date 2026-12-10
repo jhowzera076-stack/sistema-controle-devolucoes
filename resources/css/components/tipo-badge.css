@@ -1,0 +1,51 @@
+.tipo-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:5px 12px;
+
+    border-radius:999px;
+
+    font-size:.72rem;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+}
+
+.tipo-devolucao{
+
+    background:#dbeafe;
+
+    color:#1d4ed8;
+
+}
+
+.tipo-troca{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+.tipo-reenvio{
+
+    background:#fef3c7;
+
+    color:#b45309;
+
+}
+
+.tipo-default{
+
+    background:#e5e7eb;
+
+    color:#374151;
+
+}

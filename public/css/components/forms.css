@@ -1,0 +1,35 @@
+.form-label{
+
+    font-weight:600;
+
+    margin-bottom:.45rem;
+
+    color:#334155;
+
+}
+
+.form-control,
+.form-select{
+
+    border-radius:12px;
+
+    min-height:46px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    box-shadow:none;
+
+    border-color:#2563eb;
+
+}
+
+.invalid-feedback{
+
+    display:block;
+
+    font-size:.85rem;
+
+}
